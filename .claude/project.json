@@ -1,0 +1,5 @@
+{
+  "gate": {
+    "test": "python3 -m unittest discover -s .agents/hooks -p 'test_*.py' && python3 -m unittest discover -s engine/tests -p 'test_*.py' && node --check engine/scan.mjs && node engine/tests/robots.test.mjs"
+  }
+}
